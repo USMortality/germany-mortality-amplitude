@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Generated plots (regenerate from R scripts)
+*.png
+
+# Generated report PDF (regenerate from Rmd)
+germany_mortality_report.pdf
+
+# LaTeX intermediates
+*.tex
+*.aux
+*.log
+*.out
+
+# Screenshots (reference only, not analysis outputs)
+Screenshot*
